@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Cloud App</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background: #f0f4f8;
+            padding-top: 100px;
+        }
+
+        .container {
+            background: white;
+            padding: 35px;
+            width: 350px;
+            margin: auto;
+            border-radius: 12px;
+        }
+
+        input, button {
+            padding: 12px;
+            margin: 10px;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Welcome to My Cloud App</h1>
+
+        <form onsubmit="greetUser(event)">
+            <input
+                type="text"
+                id="username"
+                placeholder="Enter your name"
+                required
+            >
+
+            <br>
+
+            <button type="submit">Submit</button>
+        </form>
+
+        <h2 id="greeting"></h2>
+
+    </div>
+
+    <script>
+        function greetUser(event) {
+            event.preventDefault();
+
+            let name = document.getElementById("username").value;
+
+            document.getElementById("greeting").innerText =
+                "Hello, " + name + "!";
+        }
+    </script>
+
+</body>
+</html>
